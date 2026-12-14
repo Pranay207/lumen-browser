@@ -1,0 +1,22 @@
+Lumen contributor onboarding - recorded Git verification
+Recorded UTC: 2026-12-14T16:27:36.173618+00:00
+Scope: one Markdown introduction; no application code changed.
+
+$ git diff --check upstream/main...HEAD
+(no output)
+exit status: 0
+
+$ git diff --name-only upstream/main...HEAD
+contributors/Pranay207.md
+exit status: 0
+
+$ git diff --numstat upstream/main...HEAD
+20	0	contributors/Pranay207.md
+exit status: 0
+
+$ git log -1 --format=%H %s
+4c0c5b155a248425429928aa46970c4847f97720 docs: add Pranay207 to contributors
+exit status: 0
+
+The name, college, branch and year match the supplied contributor details.
+Native Rust/GTK/WebKitGTK builds and UI runtime tests were not run for this documentation-only change.
