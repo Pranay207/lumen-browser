@@ -1,0 +1,57 @@
+{
+  "tested_commit": "6f1d5a39eba6f35c73a63483dc1462e81da746b3",
+  "mode": "Official standalone React shell with its seeded MockBridge",
+  "url": "http://127.0.0.1:13295/",
+  "browser": "ChatGPT in-app browser",
+  "os": "Windows 11 Home Single Language 10.0.26300",
+  "first_reproduction": {
+    "picker": "left gesture",
+    "before": {
+      "settingsVisible": true,
+      "listboxes": 1,
+      "activeLabel": "left gesture"
+    },
+    "after_escape": {
+      "settingsVisible": false,
+      "listboxes": 0,
+      "activeLabel": null
+    }
+  },
+  "second_reproduction": [
+    {
+      "action": "Open right gesture picker",
+      "settingsVisible": true,
+      "listboxes": 1,
+      "activeLabel": "right gesture"
+    },
+    {
+      "action": "Close right gesture picker with its trigger",
+      "settingsVisible": true,
+      "listboxes": 0,
+      "activeLabel": "right gesture"
+    },
+    {
+      "action": "Reopen right gesture picker",
+      "settingsVisible": true,
+      "listboxes": 1,
+      "activeLabel": "right gesture"
+    },
+    {
+      "action": "Press Escape while the right gesture picker is open",
+      "settingsVisible": false,
+      "listboxes": 0,
+      "activeLabel": null
+    }
+  ],
+  "verification": {
+    "method": "Visible browser controls, accessibility snapshots, screenshots, and read-only DOM observations",
+    "native_gtk_webkit_tested": false,
+    "application_source_changed": false,
+    "bun_version": "1.4.5",
+    "ui_tests_passed": 11,
+    "ui_tests_failed": 0,
+    "production_build_exit_code": 0
+  },
+  "latest_main_checked": "1701076e41d94e92f61461981e15510218b19a47",
+  "frontend_subtree_unchanged_since_tested_commit": true
+}
