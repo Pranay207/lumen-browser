@@ -57,13 +57,14 @@ export function InternalPageHeader({ page, bridge, title, description, query, on
       if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
         if (event.defaultPrevented) return;
         event.preventDefault();
+        event.stopPropagation();
         if (document.querySelector('[role="dialog"][aria-modal="true"]')) return;
         searchRef.current?.focus();
         searchRef.current?.select();
       }
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
   }, []);
   return <header className="internal-header">
     <div className="internal-title-row">

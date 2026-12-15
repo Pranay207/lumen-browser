@@ -16,3 +16,18 @@ default dataset and the installed app's bridge protocol are unchanged.
 Native GTK window behavior, file opening/folder dialogs, WebKit website-data
 clearing and persistence require a native Linux run. The preview exercises the
 React presentation and command dispatch, without claiming those native outcomes.
+
+## Full-shell shortcut regression
+
+Also verify the production app at `/`, where `BrowserShell` owns the global
+command-palette shortcut. The page-only fixture does not mount that listener.
+
+1. Open Settings, press Ctrl+K from a non-text control, and confirm that the page
+   search receives focus. Close Settings: the command palette must stay closed.
+2. Repeat through Downloads, Privacy & Security, History and Bookmarks.
+3. Open a clearing confirmation, press Ctrl+K, and confirm that focus stays in
+   the dialog. Cancel and close the page: no command palette should be queued.
+4. Back in the browser shell, Ctrl+K must still open the command palette.
+
+The page search claims its handled key at the document before it reaches the
+window-level browser shortcut. Other keyboard events retain normal propagation.
