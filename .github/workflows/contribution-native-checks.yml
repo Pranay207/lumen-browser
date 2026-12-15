@@ -1,0 +1,137 @@
+name: Contribution native Linux verification
+
+on:
+  push:
+    branches: [chore/verify-contribution-heads-dec15]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.repository == 'Pranay207/lumen-browser'
+    name: Native Linux (${{ matrix.entry.name }})
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        entry:
+          - name: chrome-51
+            ref: 998d3c5678f0b7cc2ca157b5e2b6eaaa105bd0a6
+          - name: library-52
+            ref: b8e2c299ace3938cb1f7beb3ab7ec1c1bd543ad7
+    defaults:
+      run:
+        shell: bash
+    env:
+      CARGO_BUILD_JOBS: '2'
+      CARGO_PROFILE_DEV_DEBUG: '0'
+      CARGO_PROFILE_TEST_DEBUG: '0'
+      GDK_BACKEND: x11
+      LIBGL_ALWAYS_SOFTWARE: '1'
+    steps:
+      - name: Check out the immutable contribution head
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          repository: Pranay207/lumen-browser
+          ref: ${{ matrix.entry.ref }}
+          fetch-depth: 1
+          persist-credentials: false
+
+      - name: Record the tested commit
+        run: |
+          mkdir -p verification-evidence
+          test "$(git rev-parse HEAD)" = "${{ matrix.entry.ref }}"
+          git rev-parse HEAD | tee verification-evidence/source-head.txt
+
+      - name: Install the verified Bun version
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: '1.4.5'
+
+      - name: Install GTK and WebKitGTK development libraries
+        run: |
+          sudo apt-get update 2>&1 | tee verification-evidence/dependencies.log
+          sudo apt-get install -y --no-install-recommends build-essential pkg-config libgtk-3-dev libwebkit2gtk-4.1-dev libssl-dev xvfb xauth dbus-x11 bubblewrap 2>&1 | tee -a verification-evidence/dependencies.log
+
+      - name: Record compiler and native library versions
+        run: |
+          rustc -Vv | tee verification-evidence/environment.log
+          cargo --version | tee -a verification-evidence/environment.log
+          bun --version | tee -a verification-evidence/environment.log
+          node --version | tee -a verification-evidence/environment.log
+          pkg-config --modversion gtk+-3.0 webkit2gtk-4.1 | tee -a verification-evidence/environment.log
+
+      - name: Install the locked frontend dependencies
+        id: ui_install
+        continue-on-error: true
+        working-directory: ui
+        run: bun install --frozen-lockfile 2>&1 | tee ../verification-evidence/ui-install.log
+
+      - name: Run frontend regressions
+        id: ui_tests
+        continue-on-error: true
+        working-directory: ui
+        run: bun test tests 2>&1 | tee ../verification-evidence/ui-test.log
+
+      - name: Check TypeScript and build production assets
+        id: ui_build
+        continue-on-error: true
+        working-directory: ui
+        run: bun run build 2>&1 | tee ../verification-evidence/ui-build.log
+
+      - name: Check Rust formatting
+        id: rust_format
+        continue-on-error: true
+        run: cargo fmt --all -- --check 2>&1 | tee verification-evidence/rust-format.log
+
+      - name: Run locked Rust tests
+        id: rust_tests
+        continue-on-error: true
+        run: xvfb-run -a dbus-run-session -- cargo test --locked 2>&1 | tee verification-evidence/rust-test.log
+
+      - name: Build the native release
+        id: native_build
+        continue-on-error: true
+        run: cargo build --release --locked 2>&1 | tee verification-evidence/native-build.log
+
+      - name: Run the existing live-state acceptance harness
+        id: native_acceptance
+        continue-on-error: true
+        run: |
+          timeout 60s xvfb-run -a --server-args='-screen 0 1400x900x24' dbus-run-session -- env LUMEN_ACCEPTANCE=live-state ./target/release/lumen-browser --local-fixtures --react-native --private 2>&1 | tee verification-evidence/live-state.log
+          grep -q '^ACCEPTANCE_A=' verification-evidence/live-state.log
+          grep -q '^ACCEPTANCE_B=' verification-evidence/live-state.log
+
+      - name: Require successful outcomes and preserve the report
+        if: always()
+        env:
+          LUMEN_CHECK_UI_INSTALL: ${{ steps.ui_install.outcome }}
+          LUMEN_CHECK_UI_TESTS: ${{ steps.ui_tests.outcome }}
+          LUMEN_CHECK_UI_BUILD: ${{ steps.ui_build.outcome }}
+          LUMEN_CHECK_RUST_FORMAT: ${{ steps.rust_format.outcome }}
+          LUMEN_CHECK_RUST_TESTS: ${{ steps.rust_tests.outcome }}
+          LUMEN_CHECK_NATIVE_BUILD: ${{ steps.native_build.outcome }}
+          LUMEN_CHECK_NATIVE_ACCEPTANCE: ${{ steps.native_acceptance.outcome }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          outcomes = {key.removeprefix('LUMEN_CHECK_').lower(): value for key, value in os.environ.items() if key.startswith('LUMEN_CHECK_')}
+          folder = Path('verification-evidence')
+          folder.mkdir(exist_ok=True)
+          (folder / 'outcomes.json').write_text(json.dumps(outcomes, indent=2) + '\n', encoding='utf-8')
+          print(json.dumps(outcomes, indent=2))
+          raise SystemExit(0 if outcomes and all(value == 'success' for value in outcomes.values()) else 1)
+          PY
+
+      - name: Upload actual logs and outcomes
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: native-${{ matrix.entry.name }}
+          path: verification-evidence/
+          retention-days: 7
+          if-no-files-found: error
