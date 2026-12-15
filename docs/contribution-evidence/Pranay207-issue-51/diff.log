@@ -1,0 +1,4 @@
+warning: in the working copy of 'ui/src/styles/native-chrome.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ui/src/styles/shell.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ui/src/styles/theme-overrides.css', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'ui/src/styles/toolbar.css', LF will be replaced by CRLF the next time Git touches it

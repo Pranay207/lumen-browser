@@ -1,0 +1,22 @@
+{
+  "base": "6753727e6a7df65fb938524e3c8a30f0d1cdd7a8",
+  "upstream": "6753727e6a7df65fb938524e3c8a30f0d1cdd7a8",
+  "checks": {
+    "install": {
+      "exit_code": 0,
+      "log": "lumen51-final-install-dec15.log"
+    },
+    "test": {
+      "exit_code": 0,
+      "log": "lumen51-final-test-dec15.log"
+    },
+    "build": {
+      "exit_code": 0,
+      "log": "lumen51-final-build-dec15.log"
+    },
+    "diff": {
+      "exit_code": 0,
+      "log": "lumen51-final-diff-dec15.log"
+    }
+  }
+}

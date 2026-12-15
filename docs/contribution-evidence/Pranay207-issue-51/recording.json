@@ -1,0 +1,10 @@
+{
+  "source": "CDP Page.screencastFrame of production React chrome with repository MockBridge",
+  "frames": 50,
+  "duration_seconds_from_capture_timestamps": 74.114,
+  "capture": "Continuous CDP screencast; original capture timing retained. Narrow viewports are letterboxed for playback.",
+  "bytes": 607863,
+  "sha256": "c0143d597aaea8f86deeef269d49dec05f2fcd90d4bee6bee5aada4950f7db80",
+  "native_gtk_verified": false,
+  "audio": "none"
+}

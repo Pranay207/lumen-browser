@@ -1,0 +1,183 @@
+{
+  "implementation": "998d3c5678f0b7cc2ca157b5e2b6eaaa105bd0a6",
+  "runtime": "Production React components with repository MockBridge in Chromium; native GTK host unverified.",
+  "checks": [
+    {
+      "case": "address-keyboard-editing",
+      "firstFocus": {
+        "end": 15,
+        "focused": true,
+        "start": 0,
+        "value": "https://docs.rs"
+      },
+      "draftFocus": {
+        "end": 30,
+        "start": 0,
+        "value": "https://docs.rs/?search=borrow"
+      },
+      "afterEscape": {
+        "focused": false,
+        "value": "docs.rs"
+      }
+    },
+    {
+      "case": "native-component-committed-url-edit-draft-escape",
+      "nativeEdit": {
+        "focused": true,
+        "selection": [
+          0,
+          15
+        ],
+        "value": "https://docs.rs"
+      },
+      "nativeDraft": {
+        "selection": [
+          0,
+          70
+        ],
+        "value": "https://docs.rs/?search=ownership-and-borrowing-in-a-very-long-address"
+      }
+    },
+    {
+      "case": "system-theme-media-query",
+      "systemLight": {
+        "sidebarColor": "rgb(247, 245, 239)",
+        "theme": null
+      },
+      "systemDark": {
+        "sidebarColor": "rgb(22, 22, 19)",
+        "theme": null
+      },
+      "emulationReset": true
+    },
+    {
+      "case": "final-comfortable-host-height",
+      "fieldHeight": 36,
+      "pageOverflow": false,
+      "sidebarHeaderHeight": 44,
+      "tabCount": 4,
+      "tabHeight": 36,
+      "toolbarHeight": 44,
+      "visibleFavicons": 4
+    },
+    {
+      "case": "final-right-rail-light",
+      "overflow": false,
+      "tabCount": 4,
+      "visibleFavicons": 4,
+      "width": 36
+    },
+    {
+      "case": "final-native-host-densities",
+      "nativeCompact": {
+        "controls": [
+          {
+            "height": 24,
+            "name": "Close window"
+          },
+          {
+            "height": 24,
+            "name": "Minimize window"
+          },
+          {
+            "height": 24,
+            "name": "Maximize or restore window"
+          },
+          {
+            "height": 32,
+            "name": "Back"
+          },
+          {
+            "height": 32,
+            "name": "Forward"
+          },
+          {
+            "height": 32,
+            "name": "Reload"
+          },
+          {
+            "height": 32,
+            "name": "Main menu"
+          }
+        ],
+        "height": 38
+      },
+      "nativeLarge": {
+        "height": 46,
+        "reduced": true
+      }
+    },
+    {
+      "case": "final-360px-left",
+      "controls": [
+        {
+          "height": 24,
+          "inBounds": true,
+          "name": "Close window",
+          "width": 24
+        },
+        {
+          "height": 24,
+          "inBounds": true,
+          "name": "Minimize window",
+          "width": 24
+        },
+        {
+          "height": 24,
+          "inBounds": true,
+          "name": "Maximize or restore window",
+          "width": 24
+        },
+        {
+          "height": 32,
+          "inBounds": true,
+          "name": "Back",
+          "width": 32
+        },
+        {
+          "height": 32,
+          "inBounds": true,
+          "name": "Forward",
+          "width": 32
+        },
+        {
+          "height": 32,
+          "inBounds": true,
+          "name": "Reload",
+          "width": 32
+        },
+        {
+          "height": 30.666667938232425,
+          "inBounds": true,
+          "name": "Address and search",
+          "width": 238.6666717529297
+        },
+        {
+          "height": 32,
+          "inBounds": true,
+          "name": "Open command palette",
+          "width": 32
+        },
+        {
+          "height": 32,
+          "inBounds": true,
+          "name": "Main menu",
+          "width": 32
+        }
+      ],
+      "pageOverflow": false,
+      "sidebarOverflow": false,
+      "visibleFavicons": 4,
+      "width": 360
+    },
+    {
+      "case": "native-components-19-tabs",
+      "tabCount": 19,
+      "activeTabs": 1,
+      "pageOverflow": false,
+      "sidebarOverflow": false
+    }
+  ],
+  "console_errors_or_warnings_at_end": [],
+  "viewport_and_media_overrides_reset": true
+}
