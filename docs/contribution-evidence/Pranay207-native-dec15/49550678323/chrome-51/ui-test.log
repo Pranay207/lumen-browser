@@ -1,0 +1,38 @@
+bun test v1.4.5 (a7733435c)
+
+::group::tests/tab-menu-state.test.mjs:
+(pass) tab action menu lifecycle > dismisses when keyboard or pointer activation switches away from its tab [0.03ms]
+(pass) tab action menu lifecycle > does not close a menu on an inactive tab or while its tab stays active [0.03ms]
+
+::endgroup::
+
+::group::tests/browser-chrome.test.tsx:
+(pass) browser chrome accessibility > current and loading tabs expose states independently of colour [8.11ms]
+(pass) browser chrome accessibility > long tab names remain available to rail users and assistive technology [0.75ms]
+(pass) browser chrome accessibility > collapsed native rail keeps named controls and every tab [2.52ms]
+(pass) browser chrome accessibility > unfocused toolbar shows the committed site and real loading state [1.73ms]
+(pass) browser chrome accessibility > both toolbar presentations share named window controls [0.46ms]
+
+::endgroup::
+
+::group::tests/address-submission.test.mjs:
+(pass) address entry submission > preserves typed input for the native URL/search and scheme policy [0.05ms]
+(pass) address entry submission > mock mode follows the same address, domain, search, and unsupported-scheme rules [0.14ms]
+
+::endgroup::
+
+::group::tests/components.test.tsx:
+(pass) shared control semantics > switch exposes a labelled binary state and disabled state [0.25ms]
+(pass) shared control semantics > segmented control uses radios, one tab stop and arrow-key grouping [0.30ms]
+(pass) shared control semantics > settings rows connect their visible label to the control group [0.30ms]
+(pass) shared control semantics > text field, icon button, list row, slider and colour picker keep accessible contracts [0.70ms]
+(pass) shared control semantics > picker renders selected label with listbox trigger semantics [0.45ms]
+(pass) shared control semantics > stepper formats value and enforces min/max button states [0.83ms]
+(pass) shared control semantics > custom accent foreground stays readable [0.07ms]
+
+::endgroup::
+
+ 16 pass
+ 0 fail
+ 77 expect() calls
+Ran 16 tests across 4 files. [124.00ms]

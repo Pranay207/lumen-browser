@@ -1,0 +1,12 @@
+Diff in /home/runner/work/lumen-browser/lumen-browser/src/address.rs:69:
+         for (input, expected) in [
+             ("HTTPS://example.com/Path", "https://example.com/Path"),
+             ("HTTP://localhost:8000", "http://localhost:8000"),
+-            ("HtTpS://example.com/MixedCase", "https://example.com/MixedCase"),
++            (
++                "HtTpS://example.com/MixedCase",
++                "https://example.com/MixedCase",
++            ),
+             ("FiLe:///tmp/example.txt", "file:///tmp/example.txt"),
+             ("https://example.com", "https://example.com"),
+         ] {

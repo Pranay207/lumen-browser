@@ -1,0 +1,11 @@
+$ tsc --noEmit && vite build
+[36mvite v8.4.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+✓ 2251 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.39 kB │ gzip:  0.27 kB
+dist/assets/index-DFWB-2BU.css   84.45 kB │ gzip: 13.36 kB
+dist/assets/index-CDoshjfC.js   322.92 kB │ gzip: 96.78 kB
+
+[32m✓ built in 234ms[39m

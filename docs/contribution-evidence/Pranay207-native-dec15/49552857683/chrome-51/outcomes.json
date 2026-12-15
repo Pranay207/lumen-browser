@@ -1,0 +1,9 @@
+{
+  "native_acceptance": "success",
+  "native_build": "success",
+  "rust_format": "failure",
+  "ui_tests": "success",
+  "rust_tests": "success",
+  "ui_install": "success",
+  "ui_build": "success"
+}

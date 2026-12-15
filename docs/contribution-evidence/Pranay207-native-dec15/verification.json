@@ -1,0 +1,311 @@
+{
+  "date": "2026-12-15",
+  "baseline": "6753727e6a7df65fb938524e3c8a30f0d1cdd7a8",
+  "native_inputs": {
+    "src": "1f02f8ae4a4c27299d2c20add395a6948da9f7a5",
+    "Cargo.toml": "d30abf4d4229c739d0c83bdec5f3d680af85e761",
+    "Cargo.lock": "023f805028b558d1b8b0d97c7037e7e0d682e210"
+  },
+  "attempts": [
+    {
+      "runner": "ubuntu-24.04",
+      "run_id": 49550678323,
+      "url": "https://github.com/Pranay207/lumen-browser/actions/runs/49550678323",
+      "workflow_head": "281198c993ff4abf365176281d1744169f41027d",
+      "conclusion": "failure",
+      "heads": {
+        "chrome-51": {
+          "pr": 54,
+          "tested_head": "998d3c5678f0b7cc2ca157b5e2b6eaaa105bd0a6",
+          "outcomes": {
+            "native_acceptance": "failure",
+            "native_build": "success",
+            "rust_format": "failure",
+            "ui_tests": "success",
+            "rust_tests": "success",
+            "ui_install": "success",
+            "ui_build": "success"
+          },
+          "ui_tests": 16,
+          "ui_assertions": 77,
+          "rust_tests": 41,
+          "live_state": {},
+          "files": {
+            "source-head.txt": {
+              "path": "49550678323/chrome-51/source-head.txt",
+              "bytes": 41,
+              "sha256": "85d382a5610235f3b6a75f9b59618b5c5309c5a1a095cfe32a1a61d31c1cf1bc"
+            },
+            "environment.log": {
+              "path": "49550678323/chrome-51/environment.log",
+              "bytes": 265,
+              "sha256": "9dc5d06644e6f415ac30c97f74efe318f08de73da6950451f3463331faec806c"
+            },
+            "ui-test.log": {
+              "path": "49550678323/chrome-51/ui-test.log",
+              "bytes": 2070,
+              "sha256": "284b3002f6f3701fa9dd8054c2886a2bd00c0d3f55d1e20ae75cad670dfaa0a0"
+            },
+            "ui-build.log": {
+              "path": "49550678323/chrome-51/ui-build.log",
+              "bytes": 409,
+              "sha256": "3a410b0b856a1dbd6176825379e04ccacc9094e3396aa453688c896f793d04b4"
+            },
+            "rust-format.log": {
+              "path": "49550678323/chrome-51/rust-format.log",
+              "bytes": 600,
+              "sha256": "a170eeb635b1239cceed7abc4ea61bc25fd39dead502ba0fbe4c0ecf2c412693"
+            },
+            "rust-test.log": {
+              "path": "49550678323/chrome-51/rust-test.log",
+              "bytes": 13220,
+              "sha256": "d92a66584fa64c4ed1ea1d190925016b18b81d0cd80fd77a17d507081207fa8e"
+            },
+            "native-build.log": {
+              "path": "49550678323/chrome-51/native-build.log",
+              "bytes": 4574,
+              "sha256": "5a1855e64c09146faa1f1487eb7c3f3efdf457036d224b1c4c4da2ee8d2e8185"
+            },
+            "live-state.log": {
+              "path": "49550678323/chrome-51/live-state.log",
+              "bytes": 374,
+              "sha256": "0a4b4f327077d98acfbe2c3207349ff343f94378659364b2e256ddf29926df15"
+            },
+            "outcomes.json": {
+              "path": "49550678323/chrome-51/outcomes.json",
+              "bytes": 198,
+              "sha256": "1ac2bc21cc3450911ea6907cd94bdb0bb14d53fd91088847b57a59a157d098df"
+            }
+          }
+        },
+        "library-52": {
+          "pr": 57,
+          "tested_head": "b8e2c299ace3938cb1f7beb3ab7ec1c1bd543ad7",
+          "outcomes": {
+            "native_acceptance": "failure",
+            "native_build": "success",
+            "rust_format": "failure",
+            "ui_tests": "success",
+            "rust_tests": "success",
+            "ui_install": "success",
+            "ui_build": "success"
+          },
+          "ui_tests": 19,
+          "ui_assertions": 97,
+          "rust_tests": 41,
+          "live_state": {},
+          "files": {
+            "source-head.txt": {
+              "path": "49550678323/library-52/source-head.txt",
+              "bytes": 41,
+              "sha256": "a27bb4624c00547671270f0d30fb425651484dc6362cf307ea539b34fd41926a"
+            },
+            "environment.log": {
+              "path": "49550678323/library-52/environment.log",
+              "bytes": 265,
+              "sha256": "9dc5d06644e6f415ac30c97f74efe318f08de73da6950451f3463331faec806c"
+            },
+            "ui-test.log": {
+              "path": "49550678323/library-52/ui-test.log",
+              "bytes": 2425,
+              "sha256": "73cbae5548d89eb26e049593578bf9fc7df0086dac6eb85615cf2b4e62738740"
+            },
+            "ui-build.log": {
+              "path": "49550678323/library-52/ui-build.log",
+              "bytes": 409,
+              "sha256": "d22f60405777c6fe4b19358aa7a67b8124694fd5368a3fcab48007a871894a05"
+            },
+            "rust-format.log": {
+              "path": "49550678323/library-52/rust-format.log",
+              "bytes": 600,
+              "sha256": "a170eeb635b1239cceed7abc4ea61bc25fd39dead502ba0fbe4c0ecf2c412693"
+            },
+            "rust-test.log": {
+              "path": "49550678323/library-52/rust-test.log",
+              "bytes": 13220,
+              "sha256": "99eb0ede551e6c9e9f5ebb55b22a128f458d21c7adb815bfd12a3e36cc39976c"
+            },
+            "native-build.log": {
+              "path": "49550678323/library-52/native-build.log",
+              "bytes": 4574,
+              "sha256": "c0061537ebbe0a5ff63d1eb38560e2ae0d542e9bdc66469347666b972479478c"
+            },
+            "live-state.log": {
+              "path": "49550678323/library-52/live-state.log",
+              "bytes": 374,
+              "sha256": "1f3d7686a9cea6b8ec2d96f30a91a1ecb9afbbfef4bcbcbcd67637ba2d771488"
+            },
+            "outcomes.json": {
+              "path": "49550678323/library-52/outcomes.json",
+              "bytes": 198,
+              "sha256": "1ac2bc21cc3450911ea6907cd94bdb0bb14d53fd91088847b57a59a157d098df"
+            }
+          }
+        }
+      }
+    },
+    {
+      "runner": "ubuntu-22.04",
+      "run_id": 49552857683,
+      "url": "https://github.com/Pranay207/lumen-browser/actions/runs/49552857683",
+      "workflow_head": "1832a040f38ef892aaa542231987a56b406a2b4c",
+      "conclusion": "failure",
+      "heads": {
+        "chrome-51": {
+          "pr": 54,
+          "tested_head": "998d3c5678f0b7cc2ca157b5e2b6eaaa105bd0a6",
+          "outcomes": {
+            "native_acceptance": "success",
+            "native_build": "success",
+            "rust_format": "failure",
+            "ui_tests": "success",
+            "rust_tests": "success",
+            "ui_install": "success",
+            "ui_build": "success"
+          },
+          "ui_tests": 16,
+          "ui_assertions": 77,
+          "rust_tests": 41,
+          "live_state": {
+            "A": {
+              "draft": "A unsaved",
+              "scroll": 420,
+              "expectedScroll": 420,
+              "counter": 3
+            },
+            "B": {
+              "draft": "B unsaved",
+              "scroll": 240,
+              "expectedScroll": 240,
+              "counter": 4
+            }
+          },
+          "files": {
+            "source-head.txt": {
+              "path": "49552857683/chrome-51/source-head.txt",
+              "bytes": 41,
+              "sha256": "85d382a5610235f3b6a75f9b59618b5c5309c5a1a095cfe32a1a61d31c1cf1bc"
+            },
+            "environment.log": {
+              "path": "49552857683/chrome-51/environment.log",
+              "bytes": 265,
+              "sha256": "b9b506878c1cd7bf78e737f8f23ebb4a024763c778128edc7ffbb572aa390385"
+            },
+            "ui-test.log": {
+              "path": "49552857683/chrome-51/ui-test.log",
+              "bytes": 2070,
+              "sha256": "70b1e4e6e90a266bfcb42b015e26a4c1668e6a9c8985eaed41e375e9535efa31"
+            },
+            "ui-build.log": {
+              "path": "49552857683/chrome-51/ui-build.log",
+              "bytes": 409,
+              "sha256": "120b70d7bc6d040e1543a722aabda963d094f5605243ecf8a106c6ad85b06cf2"
+            },
+            "rust-format.log": {
+              "path": "49552857683/chrome-51/rust-format.log",
+              "bytes": 600,
+              "sha256": "a170eeb635b1239cceed7abc4ea61bc25fd39dead502ba0fbe4c0ecf2c412693"
+            },
+            "rust-test.log": {
+              "path": "49552857683/chrome-51/rust-test.log",
+              "bytes": 13220,
+              "sha256": "d601a5315b07a10b07a88723e2792b357043a5b9b36d465e25f982ab10f468f6"
+            },
+            "native-build.log": {
+              "path": "49552857683/chrome-51/native-build.log",
+              "bytes": 4574,
+              "sha256": "af2e43766b66792af9e55458eb542bf1c007b2a792735a68c47e3fca4fc32986"
+            },
+            "live-state.log": {
+              "path": "49552857683/chrome-51/live-state.log",
+              "bytes": 1227,
+              "sha256": "8d27466a3362f0424fa2b0cd2a33eec622e7fa5dfa57c1be3bf82a07316905f4"
+            },
+            "outcomes.json": {
+              "path": "49552857683/chrome-51/outcomes.json",
+              "bytes": 198,
+              "sha256": "a081a26536c08516d7cf0f0a4af20dbe9103280093bd8eb39a42219baef3ce44"
+            }
+          }
+        },
+        "library-52": {
+          "pr": 57,
+          "tested_head": "b8e2c299ace3938cb1f7beb3ab7ec1c1bd543ad7",
+          "outcomes": {
+            "native_acceptance": "success",
+            "native_build": "success",
+            "rust_format": "failure",
+            "ui_tests": "success",
+            "rust_tests": "success",
+            "ui_install": "success",
+            "ui_build": "success"
+          },
+          "ui_tests": 19,
+          "ui_assertions": 97,
+          "rust_tests": 41,
+          "live_state": {
+            "A": {
+              "draft": "A unsaved",
+              "scroll": 420,
+              "expectedScroll": 420,
+              "counter": 3
+            },
+            "B": {
+              "draft": "B unsaved",
+              "scroll": 240,
+              "expectedScroll": 240,
+              "counter": 4
+            }
+          },
+          "files": {
+            "source-head.txt": {
+              "path": "49552857683/library-52/source-head.txt",
+              "bytes": 41,
+              "sha256": "a27bb4624c00547671270f0d30fb425651484dc6362cf307ea539b34fd41926a"
+            },
+            "environment.log": {
+              "path": "49552857683/library-52/environment.log",
+              "bytes": 265,
+              "sha256": "b9b506878c1cd7bf78e737f8f23ebb4a024763c778128edc7ffbb572aa390385"
+            },
+            "ui-test.log": {
+              "path": "49552857683/library-52/ui-test.log",
+              "bytes": 2424,
+              "sha256": "a460dc5bfe28dfe2a76a85f1b8d9b6d9f6dcd03eef405ffc2a48649652c9273e"
+            },
+            "ui-build.log": {
+              "path": "49552857683/library-52/ui-build.log",
+              "bytes": 409,
+              "sha256": "1c547c1b4a8f21eaf775fa36b9d911010ef5b92827fe90ac2537fb674d31a60f"
+            },
+            "rust-format.log": {
+              "path": "49552857683/library-52/rust-format.log",
+              "bytes": 600,
+              "sha256": "a170eeb635b1239cceed7abc4ea61bc25fd39dead502ba0fbe4c0ecf2c412693"
+            },
+            "rust-test.log": {
+              "path": "49552857683/library-52/rust-test.log",
+              "bytes": 13220,
+              "sha256": "07b3fcb8a8893a99acb692d7bc6f2b4813b566203a6a21c6920c66510d69c3d2"
+            },
+            "native-build.log": {
+              "path": "49552857683/library-52/native-build.log",
+              "bytes": 4574,
+              "sha256": "57c33a0925c6c251ea0ce2066ef3406c709b4bd5716a0dfdf53c31458b61fa1e"
+            },
+            "live-state.log": {
+              "path": "49552857683/library-52/live-state.log",
+              "bytes": 1227,
+              "sha256": "017c70ef615adb2b7ff79650f46a9d6555e4ef19f988e6ab376ac3478d9964a2"
+            },
+            "outcomes.json": {
+              "path": "49552857683/library-52/outcomes.json",
+              "bytes": 198,
+              "sha256": "a081a26536c08516d7cf0f0a4af20dbe9103280093bd8eb39a42219baef3ce44"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

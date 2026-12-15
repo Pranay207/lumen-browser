@@ -1,0 +1,5 @@
+
+(lumen-browser:9862): dbind-WARNING **: 13:29:06.626: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+bwrap: setting up uid map: Permission denied
+
+** (lumen-browser:9862): ERROR **: 13:29:08.129: Failed to fully launch dbus-proxy: Child process exited with code 1

@@ -1,0 +1,16 @@
+
+(lumen-browser:8636): dbind-WARNING **: 13:39:33.224: AT-SPI: Error retrieving accessibility bus address: org.freedesktop.DBus.Error.ServiceUnknown: The name org.a11y.Bus was not provided by any .service files
+Failed to create /tmp/lumen-private-8636/cache for shader cache (No such file or directory)---disabling.
+Failed to create /tmp/lumen-private-8636/cache for shader cache (No such file or directory)---disabling.
+
+** (WebKitWebProcess:2): WARNING **: 13:39:33.534: Can't connect to a11y bus: Could not connect: No such file or directory
+
+** (WebKitWebProcess:2): WARNING **: 13:39:33.546: Can't connect to a11y bus: Could not connect: No such file or directory
+
+** (WebKitWebProcess:2): WARNING **: 13:39:33.561: Can't connect to a11y bus: Could not connect: No such file or directory
+
+** (WebKitWebProcess:2): WARNING **: 13:39:33.567: Can't connect to a11y bus: Could not connect: No such file or directory
+
+** (WebKitWebProcess:2): WARNING **: 13:39:34.825: Can't connect to a11y bus: Could not connect: No such file or directory
+ACCEPTANCE_A="{\"draft\":\"A unsaved\",\"scroll\":420,\"expectedScroll\":420,\"counter\":3}"
+ACCEPTANCE_B="{\"draft\":\"B unsaved\",\"scroll\":240,\"expectedScroll\":240,\"counter\":4}"
