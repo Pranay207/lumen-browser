@@ -1,0 +1,184 @@
+{
+  "implementation": "b8e2c299ace3938cb1f7beb3ab7ec1c1bd543ad7",
+  "runtime": "Production React components with repository MockBridge in Chromium. Native GTK/WebKitGTK runtime and persistence unverified.",
+  "checks": [
+    {
+      "case": "final-wide-settings",
+      "commands": "{\"type\":\"openSettings\"}",
+      "documentWidth": 1280,
+      "search": "Search settings",
+      "title": "Settings",
+      "width": 1280
+    },
+    {
+      "case": "final-wide-downloads",
+      "commands": "{\"type\":\"openSettings\"} \u00b7 {\"type\":\"openDownloads\"}",
+      "documentWidth": 1280,
+      "search": "Search Downloads",
+      "title": "Downloads",
+      "width": 1280
+    },
+    {
+      "case": "final-wide-privacy",
+      "commands": "{\"type\":\"openSettings\"} \u00b7 {\"type\":\"openDownloads\"} \u00b7 {\"type\":\"openPrivacy\"}",
+      "documentWidth": 1280,
+      "search": "Search Privacy & Security",
+      "title": "Privacy & Security",
+      "width": 1280
+    },
+    {
+      "case": "final-wide-history",
+      "commands": "{\"type\":\"openSettings\"} \u00b7 {\"type\":\"openDownloads\"} \u00b7 {\"type\":\"openPrivacy\"} \u00b7 {\"type\":\"openHistory\"}",
+      "documentWidth": 1280,
+      "search": "Search History",
+      "title": "History",
+      "width": 1280
+    },
+    {
+      "case": "final-wide-bookmarks",
+      "commands": "{\"type\":\"openDownloads\"} \u00b7 {\"type\":\"openPrivacy\"} \u00b7 {\"type\":\"openHistory\"} \u00b7 {\"type\":\"openBookmarks\"}",
+      "documentWidth": 1280,
+      "search": "Search Bookmarks",
+      "title": "Bookmarks",
+      "width": 1280
+    },
+    {
+      "case": "invalid-bookmark-import",
+      "alert": "Choose a bookmark JSON or HTML export.",
+      "summary": "3 of 3 bookmarks"
+    },
+    {
+      "case": "valid-bookmark-import",
+      "summary": "4 of 4 bookmarks",
+      "commands": "{\"type\":\"openPrivacy\"} \u00b7 {\"type\":\"openHistory\"} \u00b7 {\"type\":\"openBookmarks\"} \u00b7 {\"type\":\"importBookmarks\",\"items\":[{\"title\":\"Rust by Example\",\"url\":\"https://doc.rust-lang.org/rust-by-example/\",\"added_at\":1797336255684}]}",
+      "alerts": 0
+    },
+    {
+      "case": "bookmark-json-export",
+      "items": 4,
+      "containsImported": true
+    },
+    {
+      "case": "bookmark-list-action-names",
+      "openNames": 4,
+      "removeNames": 4
+    },
+    {
+      "case": "settings-search-navigation",
+      "heading": "Privacy & Security",
+      "searchValue": "",
+      "clearControls": 1
+    },
+    {
+      "case": "confirmed-settings-reset",
+      "theme": null,
+      "dialogCount": 0,
+      "remainingCommands": "{\"type\":\"setPreference\",\"key\":\"gestureLeft\",\"value\":\"none\"} \u00b7 {\"type\":\"setPreference\",\"key\":\"gestureRight\",\"value\":\"none\"} \u00b7 {\"type\":\"setPreference\",\"key\":\"gestureUp\",\"value\":\"none\"} \u00b7 {\"type\":\"setPreference\",\"key\":\"gestureDown\",\"value\":\"none\"}"
+    },
+    {
+      "case": "system-theme-light",
+      "background": "rgb(250, 249, 245)",
+      "darkMedia": false,
+      "theme": "system"
+    },
+    {
+      "case": "system-theme-dark",
+      "background": "rgb(24, 24, 21)",
+      "darkMedia": true,
+      "theme": "system"
+    },
+    {
+      "case": "final-narrow-360-settings",
+      "classes": "internal-page library-pages settings-shell theme-dark density-comfortable text-size-large reduce-motion",
+      "documentWidth": 360,
+      "overflow": [],
+      "width": 360
+    },
+    {
+      "case": "final-narrow-360-downloads",
+      "classes": "internal-page library-pages theme-dark density-comfortable text-size-large reduce-motion",
+      "documentWidth": 360,
+      "overflow": [],
+      "width": 360
+    },
+    {
+      "case": "final-narrow-360-privacy",
+      "classes": "internal-page library-pages theme-dark density-comfortable text-size-large reduce-motion",
+      "documentWidth": 360,
+      "overflow": [],
+      "width": 360
+    },
+    {
+      "case": "final-narrow-360-history",
+      "classes": "internal-page library-pages theme-dark density-comfortable text-size-large reduce-motion",
+      "documentWidth": 360,
+      "overflow": [],
+      "width": 360
+    },
+    {
+      "case": "final-narrow-360-bookmarks",
+      "classes": "internal-page library-pages theme-dark density-comfortable text-size-large reduce-motion",
+      "documentWidth": 360,
+      "overflow": [],
+      "width": 360
+    },
+    {
+      "case": "final-narrow-600-settings",
+      "classes": "internal-page library-pages settings-shell theme-light density-comfortable text-size-large reduce-motion",
+      "documentWidth": 600,
+      "overflow": [],
+      "width": 600
+    },
+    {
+      "case": "final-narrow-600-downloads",
+      "classes": "internal-page library-pages theme-light density-comfortable text-size-large reduce-motion",
+      "documentWidth": 600,
+      "overflow": [],
+      "width": 600
+    },
+    {
+      "case": "final-narrow-600-privacy",
+      "classes": "internal-page library-pages theme-light density-comfortable text-size-large reduce-motion",
+      "documentWidth": 600,
+      "overflow": [],
+      "width": 600
+    },
+    {
+      "case": "final-narrow-600-history",
+      "classes": "internal-page library-pages theme-light density-comfortable text-size-large reduce-motion",
+      "documentWidth": 600,
+      "overflow": [],
+      "width": 600
+    },
+    {
+      "case": "final-narrow-600-bookmarks",
+      "classes": "internal-page library-pages theme-light density-comfortable text-size-large reduce-motion",
+      "documentWidth": 600,
+      "overflow": [],
+      "width": 600
+    },
+    {
+      "case": "empty-bookmarks",
+      "summary": "0 of 0 bookmarks",
+      "jsonExportEnabled": false,
+      "htmlExportEnabled": false,
+      "hint": "No bookmarks yet\n\nPress Ctrl+D on a page, or import a bookmark export."
+    },
+    {
+      "case": "keyboard-and-clear-scope",
+      "observed": "Ctrl+K focused the active page search. Destructive dialog initially focused Cancel. Shift+Tab wrapped to confirmation. Escape restored trigger focus without closing Settings. History confirmation dispatched clearHistory only; Privacy Last day confirmation dispatched clearBrowsingData with range day. No command was sent when opening/cancelling a dialog."
+    },
+    {
+      "case": "final-browser-cleanup",
+      "viewportReset": true,
+      "mediaOverridesReset": true,
+      "consoleErrorsOrWarnings": []
+    },
+    {
+      "case": "modal-search-shortcut-focus",
+      "dialogOpen": true,
+      "focused": "Cancel",
+      "pageTitle": "Settings"
+    }
+  ]
+}

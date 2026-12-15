@@ -1,0 +1,8 @@
+{
+  "install": 0,
+  "test": 0,
+  "build": 0,
+  "diff": 0,
+  "native_runtime": "Unverified on Windows; Docker Linux engine returned HTTP 500 during environment check.",
+  "cargo_available": false
+}

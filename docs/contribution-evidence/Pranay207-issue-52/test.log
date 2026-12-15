@@ -1,0 +1,33 @@
+bun test v1.4.5 (a7733435c)
+
+tests\address-submission.test.mjs:
+(pass) address entry submission > preserves typed input for the native URL/search and scheme policy [0.61ms]
+(pass) address entry submission > mock mode follows the same address, domain, search, and unsupported-scheme rules [2.63ms]
+
+tests\components.test.tsx:
+(pass) shared control semantics > switch exposes a labelled binary state and disabled state [31.35ms]
+(pass) shared control semantics > segmented control uses radios, one tab stop and arrow-key grouping [6.40ms]
+(pass) shared control semantics > settings rows connect their visible label to the control group [2.39ms]
+(pass) shared control semantics > text field, icon button, list row, slider and colour picker keep accessible contracts [14.08ms]
+(pass) shared control semantics > picker renders selected label with listbox trigger semantics [12.51ms]
+(pass) shared control semantics > stepper formats value and enforces min/max button states [12.00ms]
+(pass) shared control semantics > custom accent foreground stays readable [0.90ms]
+
+tests\library-pages.test.tsx:
+(pass) library page regressions > legacy downloads have the same status in filters and rows [32.00ms]
+(pass) library page regressions > progress stays finite and within the progressbar range [0.69ms]
+(pass) library page regressions > download terminal states expose their available actions and status text [21.95ms]
+(pass) library page regressions > empty bookmarks explain how to add data and disable empty exports [17.79ms]
+(pass) library page regressions > history clearing is explicitly all-history and named independently of site data [62.09ms]
+(pass) library page regressions > privacy search filters real controls and explains a missing active website [5.05ms]
+(pass) library page regressions > privacy data clearing requires review and does not silently clear on render [10.53ms]
+(pass) library page regressions > destructive confirmations are labelled and place Cancel before confirmation [3.61ms]
+
+tests\tab-menu-state.test.mjs:
+(pass) tab action menu lifecycle > dismisses when keyboard or pointer activation switches away from its tab [0.97ms]
+(pass) tab action menu lifecycle > does not close a menu on an inactive tab or while its tab stays active [0.17ms]
+
+ 19 pass
+ 0 fail
+ 97 expect() calls
+Ran 19 tests across 4 files. [778.00ms]
