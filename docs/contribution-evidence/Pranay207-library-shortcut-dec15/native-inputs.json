@@ -1,0 +1,10 @@
+{
+  "previous_head": "b8e2c299ace3938cb1f7beb3ab7ec1c1bd543ad7",
+  "head": "20654f72fb2f5b2ba0ae77c1b2ad67784a16fe9b",
+  "identical_native_inputs": {
+    "src": "1f02f8ae4a4c27299d2c20add395a6948da9f7a5",
+    "Cargo.toml": "d30abf4d4229c739d0c83bdec5f3d680af85e761",
+    "Cargo.lock": "023f805028b558d1b8b0d97c7037e7e0d682e210"
+  },
+  "native_checks_repeated": false
+}

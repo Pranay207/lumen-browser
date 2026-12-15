@@ -1,0 +1,54 @@
+{
+  "head": "20654f72fb2f5b2ba0ae77c1b2ad67784a16fe9b",
+  "previousHead": "b8e2c299ace3938cb1f7beb3ab7ec1c1bd543ad7",
+  "runtime": "Complete production BrowserShell with repository MockBridge in Chromium; native GTK not exercised by these UI checks",
+  "checks": [
+    {
+      "case": "settings-search-focus",
+      "focusedLabel": "Search settings"
+    },
+    {
+      "case": "settings-close-does-not-open-palette",
+      "palettePresent": false
+    },
+    {
+      "case": "browser-palette-shortcut-preserved",
+      "palettePresent": true
+    },
+    {
+      "case": "Downloads-search-and-close",
+      "focusedLabel": "Search Downloads",
+      "palettePresent": false
+    },
+    {
+      "case": "Privacy & Security-search-and-close",
+      "focusedLabel": "Search Privacy & Security",
+      "palettePresent": false
+    },
+    {
+      "case": "History-search-and-close",
+      "focusedLabel": "Search History",
+      "palettePresent": false
+    },
+    {
+      "case": "Bookmarks-search-and-close",
+      "focusedLabel": "Search Bookmarks",
+      "palettePresent": false
+    },
+    {
+      "case": "confirmation-retains-safe-focus",
+      "focus": {
+        "label": null,
+        "tag": "BUTTON",
+        "text": "Cancel"
+      }
+    },
+    {
+      "case": "confirmation-close-does-not-queue-palette",
+      "palettePresent": false
+    }
+  ],
+  "console": [],
+  "consoleScope": "Final confirmation regression tab",
+  "finalSnapshot": "- complementary:\n  - generic: Lumen\n  - button \"Collapse sidebar\":\n  - generic: Essentials\n  - button \"GitHub\":\n    - generic: GitHub\n  - button \"Mail\":\n    - generic: Mail\n  - button \"Docs\":\n    - generic: Docs\n  - button \"Localhost\":\n    - generic: Localhost\n  - generic: Research\n  - button \"Create tab\":\n  - button \"GitHub\":\n    - generic: G\n    - generic: GitHub\n    - generic \"Pinned\": \u2022\n  - button \"Tab actions for GitHub\":\n  - button \"Close GitHub\":\n  - button \"Mail \u2014 Inbox\":\n    - generic: M\n    - generic: Mail \u2014 Inbox\n  - button \"Tab actions for Mail \u2014 Inbox\":\n  - button \"Close Mail \u2014 Inbox\":\n  - button \"Rust ownership \u2014 Docs\":\n    - generic: D\n    - generic: Rust ownership \u2014 Docs\n  - button \"Tab actions for Rust ownership \u2014 Docs\":\n  - button \"Close Rust ownership \u2014 Docs\":\n  - button \"The Rust Book\":\n    - generic: D\n    - generic: The Rust Book\n  - button \"Tab actions for The Rust Book\":\n  - button \"Close The Rust Book\":\n  - button \"Research\":\n    - text: Research\n  - button \"Downloads 1\":\n    - generic: Downloads\n    - generic: \"1\"\n  - button \"Settings\":\n    - generic: Settings\n- main:\n  - generic \"Window controls\":\n    - button \"Close window\"\n    - button \"Minimize window\"\n    - button \"Maximize window\"\n  - button \"Back\":\n  - button \"Forward\" [disabled]:\n  - button \"Reload\":\n  - textbox \"Address and search\":\n    - /placeholder: Search or enter address\n    - text: docs.rs\n  - generic: Ctrl L\n  - button \"Open command palette\":\n  - button \"Main menu\":\n  - text: docs.rs\n  - generic: Sandboxed renderer\n  - heading \"Rust ownership \u2014 Docs\" [level=1]\n  - paragraph: WebKitGTK page viewport \u00b7 261 MiB shell estimate\n  - generic: rust-book.pdf\n  - generic: 2.1 / 2.9 MB \u00b7 72%\n  - button \"Dismiss download\":"
+}
